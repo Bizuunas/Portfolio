@@ -27,7 +27,7 @@ db.once('open', () => console.log('Connected to database successfully'))
 
 //====================================================
 // MONGO DATABASE SCHEMA
-//====================================================
+//==================================================== 
 
 const BookSchema = new mongoose.Schema({
     title: String,
