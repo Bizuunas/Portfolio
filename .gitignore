@@ -1,1 +1,11 @@
 node_modules/
+dist/
+.astro/
+
+# OS cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Large practice datasets — see MongoDB_pratimai/README.md
+JavaScript-Full-Stack/MongoDB_pratimai/**/*.json
